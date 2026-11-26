@@ -1,0 +1,3334 @@
+[
+    {
+        "personagem": "Isaac",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Lost Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Cute Baby"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Glass Baby"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Shadow Baby"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Dead Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Crow Baby"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Fighting Baby"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Begotten Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Wrapped Baby"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Glitch Baby"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Mom's Heart",
+        "itens": [
+            "-0- Baby"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Goat Head Baby"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Super Greed Baby"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Smelter"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Marrow"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Wisp Baby"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Mom's Heart",
+        "itens": [
+            "Double Baby"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Isaac",
+        "itens": [
+            "Isaac's Tears"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Isaac",
+        "itens": [
+            "A Cross"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Isaac",
+        "itens": [
+            "A Bag of Pennies"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Isaac",
+        "itens": [
+            "Guillotine"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Isaac",
+        "itens": [
+            "The D6"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Isaac",
+        "itens": [
+            "Eve's Bird Foot"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Isaac",
+        "itens": [
+            "Bloody Lust"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Isaac",
+        "itens": [
+            "Satanic Bible"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Isaac",
+        "itens": [
+            "Lazarus' Rags"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Isaac",
+        "itens": [
+            "Blank Card"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Isaac",
+        "itens": [
+            "Isaac's Heart"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Isaac",
+        "itens": [
+            "Rune Bag"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Isaac",
+        "itens": [
+            "Keeper holds Wooden Nickel"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Isaac",
+        "itens": [
+            "Locust of Wrath"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Isaac",
+        "itens": [
+            "Slipped Rib"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Isaac",
+        "itens": [
+            "Book of Virtues"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Isaac",
+        "itens": [
+            "The Stairway"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "???",
+        "itens": [
+            "The D20"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "???",
+        "itens": [
+            "Celtic Cross"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "???",
+        "itens": [
+            "Cain's Eye"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "???",
+        "itens": [
+            "The Left Hand"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "???",
+        "itens": [
+            "Fate"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "???",
+        "itens": [
+            "Sacrificial Dagger"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "???",
+        "itens": [
+            "Blood Penny"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "???",
+        "itens": [
+            "Abaddon"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "???",
+        "itens": [
+            "Store Credit"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "???",
+        "itens": [
+            "Mysterious Paper"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "???",
+        "itens": [
+            "The Body"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "???",
+        "itens": [
+            "Cambion Conception"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "???",
+        "itens": [
+            "Deep Pockets"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "???",
+        "itens": [
+            "Locust of Famine"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "???",
+        "itens": [
+            "Jaw Bone"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "???",
+        "itens": [
+            "Blessed Penny"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "???",
+        "itens": [
+            "Birthright"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Satan",
+        "itens": [
+            "Mom's Knife"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Satan",
+        "itens": [
+            "Guardian Angel"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Satan",
+        "itens": [
+            "A Bag of Bombs"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Satan",
+        "itens": [
+            "Judas' Tongue"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Satan",
+        "itens": [
+            "Forget Me Now"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Satan",
+        "itens": [
+            "The Razor"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Satan",
+        "itens": [
+            "Blood Rights"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Satan",
+        "itens": [
+            "Daemon's Tail"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Satan",
+        "itens": [
+            "Broken Ankh"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Satan",
+        "itens": [
+            "Book of Secrets"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Satan",
+        "itens": [
+            "The Mind"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Satan",
+        "itens": [
+            "Serpent's Kiss"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Satan",
+        "itens": [
+            "Keeper holds Store Key"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Satan",
+        "itens": [
+            "Locust of Pestilence"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Satan",
+        "itens": [
+            "Pointy Rib"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Satan",
+        "itens": [
+            "Urn of Souls"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Satan",
+        "itens": [
+            "Red Stew"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "The Lamb",
+        "itens": [
+            "Missing Poster"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "The Lamb",
+        "itens": [
+            "Maggy's Faith"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "The Lamb",
+        "itens": [
+            "Abel"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "The Lamb",
+        "itens": [
+            "Curved Horn"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "The Lamb",
+        "itens": [
+            "???'s Soul"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "The Lamb",
+        "itens": [
+            "Black Lipstick"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "The Lamb",
+        "itens": [
+            "Samson's Lock"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "The Lamb",
+        "itens": [
+            "Demon Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "The Lamb",
+        "itens": [
+            "Pandora's Box"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "The Lamb",
+        "itens": [
+            "Mystery Sack"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "The Lamb",
+        "itens": [
+            "The Soul"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "The Lamb",
+        "itens": [
+            "Succubus"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "The Lamb",
+        "itens": [
+            "Karma"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "The Lamb",
+        "itens": [
+            "Locust of Death"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "The Lamb",
+        "itens": [
+            "Brittle Bones"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "The Lamb",
+        "itens": [
+            "Alabaster Box"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "The Lamb",
+        "itens": [
+            "Damocles"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Mega Satan",
+        "itens": [
+            "Cry Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Mega Satan",
+        "itens": [
+            "Red Baby"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Mega Satan",
+        "itens": [
+            "Green Baby"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Mega Satan",
+        "itens": [
+            "Brown Baby"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Mega Satan",
+        "itens": [
+            "Blue Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Mega Satan",
+        "itens": [
+            "Lil' Baby"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Mega Satan",
+        "itens": [
+            "Rage Baby"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Mega Satan",
+        "itens": [
+            "Black Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Mega Satan",
+        "itens": [
+            "Long Baby"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Mega Satan",
+        "itens": [
+            "Yellow Baby"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Mega Satan",
+        "itens": [
+            "White Baby"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Mega Satan",
+        "itens": [
+            "Big Baby"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Mega Satan",
+        "itens": [
+            "Noose Baby"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Mega Satan",
+        "itens": [
+            "Mort Baby"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Mega Satan",
+        "itens": [
+            "Bound Baby"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Mega Satan",
+        "itens": [
+            "Glowing Baby"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Mega Satan",
+        "itens": [
+            "Illusion Baby"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Boss Rush",
+        "itens": [
+            "Isaac's Head"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Boss Rush",
+        "itens": [
+            "Maggy's Bow"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Boss Rush",
+        "itens": [
+            "Cain's Other Eye"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Boss Rush",
+        "itens": [
+            "Judas' Shadow"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Boss Rush",
+        "itens": [
+            "???'s Only Friend"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Boss Rush",
+        "itens": [
+            "Eve's Mascara"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Boss Rush",
+        "itens": [
+            "Samson's Chains"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Boss Rush",
+        "itens": [
+            "The Nail"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Boss Rush",
+        "itens": [
+            "Missing No."
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Boss Rush",
+        "itens": [
+            "Undefined"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Boss Rush",
+        "itens": [
+            "The D100"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Boss Rush",
+        "itens": [
+            "Immaculate Conception"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Boss Rush",
+        "itens": [
+            "Sticky Nickels"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Boss Rush",
+        "itens": [
+            "Locust of Conquest"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Boss Rush",
+        "itens": [
+            "Divorce Papers"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Boss Rush",
+        "itens": [
+            "Beth's Faith"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Boss Rush",
+        "itens": [
+            "Rock Bottom"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Hush",
+        "itens": [
+            "Fart Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Hush",
+        "itens": [
+            "Purity"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Hush",
+        "itens": [
+            "D12"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Hush",
+        "itens": [
+            "Betrayal"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Hush",
+        "itens": [
+            "Fate's Reward"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Hush",
+        "itens": [
+            "Athame"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Hush",
+        "itens": [
+            "Blind Rage"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Hush",
+        "itens": [
+            "Maw of the Void"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Hush",
+        "itens": [
+            "Empty Vessel"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Hush",
+        "itens": [
+            "Eden's Blessing"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Hush",
+        "itens": [
+            "Sworn Protector"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Hush",
+        "itens": [
+            "Incubus"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Hush",
+        "itens": [
+            "Keeper now holds... A Penny!"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Hush",
+        "itens": [
+            "Hushy"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Hush",
+        "itens": [
+            "Hallowed Ground"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Hush",
+        "itens": [
+            "Divine Intervention"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Hush",
+        "itens": [
+            "Vanishing Twin"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Lil' Chest"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Censer"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Evil Eye"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Ultra Greed",
+        "itens": [
+            "My Shadow"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Cracked Dice"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Black Feather"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Lusty Blood"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Lilith"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Key Bum"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Ultra Greed",
+        "itens": [
+            "GB Bug"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Zodiac"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Box of Friends"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Rib of Greed"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Brown Nugget"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Finger Bone"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Soul Locket"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Ultra Greed",
+        "itens": [
+            "Inner Child"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "D1"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Glyph of Balance"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Sack of Sacks"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Eye of Belial"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Meconium"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Crow Heart"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Stem Cell"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Bat Wing"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Plan C"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Metronome"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Dad's Lost Coin"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Duality"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Eye of Greed"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Black Rune"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Dad's Ring"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Vade Retro"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Genesis"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Delirium",
+        "itens": [
+            "D infinity"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Delirium",
+        "itens": [
+            "Eucharist"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Delirium",
+        "itens": [
+            "Silver Dollar"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Delirium",
+        "itens": [
+            "Shade"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Delirium",
+        "itens": [
+            "King Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Delirium",
+        "itens": [
+            "Dull Razor"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Delirium",
+        "itens": [
+            "Bloody Crown"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Delirium",
+        "itens": [
+            "Dark Prince's Crown"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Delirium",
+        "itens": [
+            "Compound Fracture"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Delirium",
+        "itens": [
+            "Eden's Soul"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Delirium",
+        "itens": [
+            "Holy Card"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Delirium",
+        "itens": [
+            "Euthanasia"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Delirium",
+        "itens": [
+            "Crooked Penny"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Delirium",
+        "itens": [
+            "Void"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Delirium",
+        "itens": [
+            "Book of the Dead"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Delirium",
+        "itens": [
+            "Star of Bethlehem"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Delirium",
+        "itens": [
+            "Suplex!"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Delirium",
+        "itens": [
+            "D infinity"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Delirium",
+        "itens": [
+            "Eucharist"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Delirium",
+        "itens": [
+            "Silver Dollar"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Delirium",
+        "itens": [
+            "Shade"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Delirium",
+        "itens": [
+            "King Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Delirium",
+        "itens": [
+            "Dull Razor"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Delirium",
+        "itens": [
+            "Bloody Crown"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Delirium",
+        "itens": [
+            "Dark Prince's Crown"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Delirium",
+        "itens": [
+            "Compound Fracture"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Delirium",
+        "itens": [
+            "Eden's Soul"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Delirium",
+        "itens": [
+            "Holy Card"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Delirium",
+        "itens": [
+            "Euthanasia"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Delirium",
+        "itens": [
+            "Crooked Penny"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Delirium",
+        "itens": [
+            "Void"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Delirium",
+        "itens": [
+            "Book of the Dead"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Delirium",
+        "itens": [
+            "Star of Bethlehem"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Delirium",
+        "itens": [
+            "Suplex!"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "Mother",
+        "itens": [
+            "Meat Cleaver"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "Mother",
+        "itens": [
+            "Yuck Heart"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "Mother",
+        "itens": [
+            "Guppy's Eye"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "Mother",
+        "itens": [
+            "Akeldama"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "Mother",
+        "itens": [
+            "Eternal D6"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "Mother",
+        "itens": [
+            "Bird Cage"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "Mother",
+        "itens": [
+            "Bloody Gust"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "Mother",
+        "itens": [
+            "Devil's Crown"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "Mother",
+        "itens": [
+            "Tinytoma"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "Mother",
+        "itens": [
+            "'M"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "Mother",
+        "itens": [
+            "Lost Soul"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "Mother",
+        "itens": [
+            "Blood Puppy"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "Mother",
+        "itens": [
+            "Keeper's Sack"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "Mother",
+        "itens": [
+            "Lil Portal"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "Mother",
+        "itens": [
+            "Bone Spurs"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "Mother",
+        "itens": [
+            "Revelation"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "Mother",
+        "itens": [
+            "Magic Skin"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "The Beast",
+        "itens": [
+            "Options?"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "The Beast",
+        "itens": [
+            "Candy Heart"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "The Beast",
+        "itens": [
+            "A Pound of Flesh"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "The Beast",
+        "itens": [
+            "Redemption"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "The Beast",
+        "itens": [
+            "Montezuma's Revenge"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "The Beast",
+        "itens": [
+            "Cracked Orb"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "The Beast",
+        "itens": [
+            "Empty Heart"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "The Beast",
+        "itens": [
+            "Lil Abaddon"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "The Beast",
+        "itens": [
+            "Astral Projection"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "The Beast",
+        "itens": [
+            "Everything Jar"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "The Beast",
+        "itens": [
+            "Hungry Soul"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "The Beast",
+        "itens": [
+            "C Section"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "The Beast",
+        "itens": [
+            "Keeper's Box"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "The Beast",
+        "itens": [
+            "Worm Friend"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "The Beast",
+        "itens": [
+            "Spirit Shackles"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "The Beast",
+        "itens": [
+            "Jar of Wisps"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "The Beast",
+        "itens": [
+            "Friend Finder"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "(All Above)",
+        "itens": [
+            "Buddy Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "(All Above)",
+        "itens": [
+            "Colorful Baby"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "(All Above)",
+        "itens": [
+            "Picky Baby"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "(All Above)",
+        "itens": [
+            "Belial Baby"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "(All Above)",
+        "itens": [
+            "Hive Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "(All Above)",
+        "itens": [
+            "Whore Baby"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "(All Above)",
+        "itens": [
+            "Revenge Baby"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "(All Above)",
+        "itens": [
+            "Sucky Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "(All Above)",
+        "itens": [
+            "Dripping Baby"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "(All Above)",
+        "itens": [
+            "Cracked Baby"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "(All Above)",
+        "itens": [
+            "Godhead"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "(All Above)",
+        "itens": [
+            "Dark Baby"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "(All Above)",
+        "itens": [
+            "Sale Baby"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "(All Above)",
+        "itens": [
+            "Apollyon Baby"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "(All Above)",
+        "itens": [
+            "Bone Baby"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "(All Above)",
+        "itens": [
+            "Hope Baby"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "(All Above)",
+        "itens": [
+            "Solomon's Baby"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "(All Above)",
+        "itens": [
+            "Buddy Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "(All Above)",
+        "itens": [
+            "Colorful Baby"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "(All Above)",
+        "itens": [
+            "Picky Baby"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "(All Above)",
+        "itens": [
+            "Belial Baby"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "(All Above)",
+        "itens": [
+            "Hive Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "(All Above)",
+        "itens": [
+            "Whore Baby"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "(All Above)",
+        "itens": [
+            "Revenge Baby"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "(All Above)",
+        "itens": [
+            "Sucky Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "(All Above)",
+        "itens": [
+            "Dripping Baby"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "(All Above)",
+        "itens": [
+            "Cracked Baby"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "(All Above)",
+        "itens": [
+            "Godhead"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "(All Above)",
+        "itens": [
+            "Dark Baby"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "(All Above)",
+        "itens": [
+            "Sale Baby"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "(All Above)",
+        "itens": [
+            "Apollyon Baby"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "(All Above)",
+        "itens": [
+            "Bone Baby"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "(All Above)",
+        "itens": [
+            "Hope Baby"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "(All Above)",
+        "itens": [
+            "Solomon's Baby"
+        ]
+    },
+    {
+        "personagem": "Isaac",
+        "boss": "(All Above)",
+        "itens": [
+            "Buddy Baby"
+        ]
+    },
+    {
+        "personagem": "Magdalene",
+        "boss": "(All Above)",
+        "itens": [
+            "Colorful Baby"
+        ]
+    },
+    {
+        "personagem": "Cain",
+        "boss": "(All Above)",
+        "itens": [
+            "Picky Baby"
+        ]
+    },
+    {
+        "personagem": "Judas",
+        "boss": "(All Above)",
+        "itens": [
+            "Belial Baby"
+        ]
+    },
+    {
+        "personagem": "???",
+        "boss": "(All Above)",
+        "itens": [
+            "Hive Baby"
+        ]
+    },
+    {
+        "personagem": "Eve",
+        "boss": "(All Above)",
+        "itens": [
+            "Whore Baby"
+        ]
+    },
+    {
+        "personagem": "Samson",
+        "boss": "(All Above)",
+        "itens": [
+            "Revenge Baby"
+        ]
+    },
+    {
+        "personagem": "Azazel",
+        "boss": "(All Above)",
+        "itens": [
+            "Sucky Baby"
+        ]
+    },
+    {
+        "personagem": "Lazarus",
+        "boss": "(All Above)",
+        "itens": [
+            "Dripping Baby"
+        ]
+    },
+    {
+        "personagem": "Eden",
+        "boss": "(All Above)",
+        "itens": [
+            "Cracked Baby"
+        ]
+    },
+    {
+        "personagem": "The Lost",
+        "boss": "(All Above)",
+        "itens": [
+            "Godhead"
+        ]
+    },
+    {
+        "personagem": "Lilith",
+        "boss": "(All Above)",
+        "itens": [
+            "Dark Baby"
+        ]
+    },
+    {
+        "personagem": "Keeper",
+        "boss": "(All Above)",
+        "itens": [
+            "Sale Baby"
+        ]
+    },
+    {
+        "personagem": "Apollyon",
+        "boss": "(All Above)",
+        "itens": [
+            "Apollyon Baby"
+        ]
+    },
+    {
+        "personagem": "The Forgotten",
+        "boss": "(All Above)",
+        "itens": [
+            "Bone Baby"
+        ]
+    },
+    {
+        "personagem": "Bethany",
+        "boss": "(All Above)",
+        "itens": [
+            "Hope Baby"
+        ]
+    },
+    {
+        "personagem": "Jacob and Esau",
+        "boss": "(All Above)",
+        "itens": [
+            "Solomon's Baby"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Isaac",
+        "itens": [
+            "Mom's Lock"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Isaac",
+        "itens": [
+            "Holy Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Isaac",
+        "itens": [
+            "Gilded Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Isaac",
+        "itens": [
+            "Your Soul"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Isaac",
+        "itens": [
+            "Dingle Berry"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Isaac",
+        "itens": [
+            "Strange Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Isaac",
+        "itens": [
+            "Temporary Tattoo"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Isaac",
+        "itens": [
+            "Wicked Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Isaac",
+        "itens": [
+            "Torn Pocket"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Isaac",
+        "itens": [
+            "Nuh Uh!"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Isaac",
+        "itens": [
+            "Kid's Drawing"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Isaac",
+        "itens": [
+            "The Twins"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Isaac",
+        "itens": [
+            "Keeper's Bargain"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Isaac",
+        "itens": [
+            "Cricket Leg"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Isaac",
+        "itens": [
+            "Polished Bone"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Isaac",
+        "itens": [
+            "Expansion Pack"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Isaac",
+        "itens": [
+            "RC Remote"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "???",
+        "itens": [
+            "Mom's Lock"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "???",
+        "itens": [
+            "Holy Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "???",
+        "itens": [
+            "Gilded Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "???",
+        "itens": [
+            "Your Soul"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "???",
+        "itens": [
+            "Dingle Berry"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "???",
+        "itens": [
+            "Strange Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "???",
+        "itens": [
+            "Temporary Tattoo"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "???",
+        "itens": [
+            "Wicked Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "???",
+        "itens": [
+            "Torn Pocket"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "???",
+        "itens": [
+            "Nuh Uh!"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "???",
+        "itens": [
+            "Kid's Drawing"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "???",
+        "itens": [
+            "The Twins"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "???",
+        "itens": [
+            "Keeper's Bargain"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "???",
+        "itens": [
+            "Cricket Leg"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "???",
+        "itens": [
+            "Polished Bone"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "???",
+        "itens": [
+            "Expansion Pack"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "???",
+        "itens": [
+            "RC Remote"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Satan",
+        "itens": [
+            "Mom's Lock"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Satan",
+        "itens": [
+            "Holy Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Satan",
+        "itens": [
+            "Gilded Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Satan",
+        "itens": [
+            "Your Soul"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Satan",
+        "itens": [
+            "Dingle Berry"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Satan",
+        "itens": [
+            "Strange Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Satan",
+        "itens": [
+            "Temporary Tattoo"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Satan",
+        "itens": [
+            "Wicked Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Satan",
+        "itens": [
+            "Torn Pocket"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Satan",
+        "itens": [
+            "Nuh Uh!"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Satan",
+        "itens": [
+            "Kid's Drawing"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Satan",
+        "itens": [
+            "The Twins"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Satan",
+        "itens": [
+            "Keeper's Bargain"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Satan",
+        "itens": [
+            "Cricket Leg"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Satan",
+        "itens": [
+            "Polished Bone"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Satan",
+        "itens": [
+            "Expansion Pack"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Satan",
+        "itens": [
+            "RC Remote"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "The Lamb",
+        "itens": [
+            "Mom's Lock"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "The Lamb",
+        "itens": [
+            "Holy Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "The Lamb",
+        "itens": [
+            "Gilded Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "The Lamb",
+        "itens": [
+            "Your Soul"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "The Lamb",
+        "itens": [
+            "Dingle Berry"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "The Lamb",
+        "itens": [
+            "Strange Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "The Lamb",
+        "itens": [
+            "Temporary Tattoo"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "The Lamb",
+        "itens": [
+            "Wicked Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "The Lamb",
+        "itens": [
+            "Torn Pocket"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "The Lamb",
+        "itens": [
+            "Nuh Uh!"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "The Lamb",
+        "itens": [
+            "Kid's Drawing"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "The Lamb",
+        "itens": [
+            "The Twins"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "The Lamb",
+        "itens": [
+            "Keeper's Bargain"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "The Lamb",
+        "itens": [
+            "Cricket Leg"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "The Lamb",
+        "itens": [
+            "Polished Bone"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "The Lamb",
+        "itens": [
+            "Expansion Pack"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "The Lamb",
+        "itens": [
+            "RC Remote"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Mega Satan",
+        "itens": [
+            "Mega Chest"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Mega Satan",
+        "itens": [
+            "Queen of Hearts"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Mega Satan",
+        "itens": [
+            "Gold Pill"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Mega Satan",
+        "itens": [
+            "Black Sack"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Mega Satan",
+        "itens": [
+            "Charming Poop"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Mega Satan",
+        "itens": [
+            "Horse Pill"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Mega Satan",
+        "itens": [
+            "Crane Game"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Mega Satan",
+        "itens": [
+            "Hell Game"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Mega Satan",
+        "itens": [
+            "Wooden Chest"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Mega Satan",
+        "itens": [
+            "Wild Card"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Mega Satan",
+        "itens": [
+            "Haunted Chest"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Mega Satan",
+        "itens": [
+            "Fool's Gold"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Mega Satan",
+        "itens": [
+            "Golden Penny"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Mega Satan",
+        "itens": [
+            "Rotten Beggar"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Mega Satan",
+        "itens": [
+            "Golden Battery"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Mega Satan",
+        "itens": [
+            "Confessional"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Mega Satan",
+        "itens": [
+            "Golden Trinket"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Isaac"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Magdalene"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Cain"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Judas"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of ???"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Eve"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Samson"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Azazel"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Lazarus"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Eden"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of the Lost"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Lilith"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of the Keeper"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Apollyon"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of the Forgotten"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Bethany"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Boss Rush",
+        "itens": [
+            "Soul of Jacob and Esau"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Isaac"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Magdalene"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Cain"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Judas"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Hush",
+        "itens": [
+            "Soul of ???"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Eve"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Samson"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Azazel"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Lazarus"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Eden"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Hush",
+        "itens": [
+            "Soul of the Lost"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Lilith"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Hush",
+        "itens": [
+            "Soul of the Keeper"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Apollyon"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Hush",
+        "itens": [
+            "Soul of the Forgotten"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Bethany"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Hush",
+        "itens": [
+            "Soul of Jacob and Esau"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Stars"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Lovers"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Wheel of Fortune"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Magician"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Emperor"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Empress"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Strength"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Devil"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Judgement"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The World"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Fool"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The High Priestess"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Hanged Man"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Tower"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "Death"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Hierophant"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Ultra Greedier",
+        "itens": [
+            "The Sun and the Moon"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Delirium",
+        "itens": [
+            "Spindown Dice"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Delirium",
+        "itens": [
+            "Hypercoagulation"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Delirium",
+        "itens": [
+            "Bag of Crafting"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Delirium",
+        "itens": [
+            "Dark Arts"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Delirium",
+        "itens": [
+            "IBS"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Delirium",
+        "itens": [
+            "Sumptorium"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Delirium",
+        "itens": [
+            "Berserk!"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Delirium",
+        "itens": [
+            "Hemoptysis"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Delirium",
+        "itens": [
+            "Flip"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Delirium",
+        "itens": [
+            "Corrupted Data"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Delirium",
+        "itens": [
+            "Ghost Bombs"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Delirium",
+        "itens": [
+            "Gello"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Delirium",
+        "itens": [
+            "Keeper's Kin"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Delirium",
+        "itens": [
+            "Abyss"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Delirium",
+        "itens": [
+            "Decap Attack"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Delirium",
+        "itens": [
+            "Lemegeton"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Delirium",
+        "itens": [
+            "Anima Sola"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "Mother",
+        "itens": [
+            "Dice Bag"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "Mother",
+        "itens": [
+            "Mother's Kiss"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "Mother",
+        "itens": [
+            "Lucky Sack"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "Mother",
+        "itens": [
+            "Number Magnet"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "Mother",
+        "itens": [
+            "Ring Cap"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "Mother",
+        "itens": [
+            "Lil Clot"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "Mother",
+        "itens": [
+            "Swallowed M80"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "Mother",
+        "itens": [
+            "Azazel's Stump"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "Mother",
+        "itens": [
+            "Torn Card"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "Mother",
+        "itens": [
+            "Modeling Clay"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "Mother",
+        "itens": [
+            "Crystal Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "Mother",
+        "itens": [
+            "Adoption Papers"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "Mother",
+        "itens": [
+            "Cursed Penny"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "Mother",
+        "itens": [
+            "Apollyon's Best Friend"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "Mother",
+        "itens": [
+            "Hollow Heart"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "Mother",
+        "itens": [
+            "Beth's Essence"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "Mother",
+        "itens": [
+            "Found Soul"
+        ]
+    },
+    {
+        "personagem": "Tainted Isaac",
+        "boss": "The Beast",
+        "itens": [
+            "Glitched Crown"
+        ]
+    },
+    {
+        "personagem": "Tainted Magdalene",
+        "boss": "The Beast",
+        "itens": [
+            "Belly Jelly"
+        ]
+    },
+    {
+        "personagem": "Tainted Cain",
+        "boss": "The Beast",
+        "itens": [
+            "Blue Key"
+        ]
+    },
+    {
+        "personagem": "Tainted Judas",
+        "boss": "The Beast",
+        "itens": [
+            "Sanguine Bond"
+        ]
+    },
+    {
+        "personagem": "Tainted ???",
+        "boss": "The Beast",
+        "itens": [
+            "The Swarm"
+        ]
+    },
+    {
+        "personagem": "Tainted Eve",
+        "boss": "The Beast",
+        "itens": [
+            "Heartbreak"
+        ]
+    },
+    {
+        "personagem": "Tainted Samson",
+        "boss": "The Beast",
+        "itens": [
+            "Larynx"
+        ]
+    },
+    {
+        "personagem": "Tainted Azazel",
+        "boss": "The Beast",
+        "itens": [
+            "Azazel's Rage"
+        ]
+    },
+    {
+        "personagem": "Tainted Lazarus",
+        "boss": "The Beast",
+        "itens": [
+            "Salvation"
+        ]
+    },
+    {
+        "personagem": "Tainted Eden",
+        "boss": "The Beast",
+        "itens": [
+            "TMTRAINER"
+        ]
+    },
+    {
+        "personagem": "Tainted Lost",
+        "boss": "The Beast",
+        "itens": [
+            "Sacred Orb"
+        ]
+    },
+    {
+        "personagem": "Tainted Lilith",
+        "boss": "The Beast",
+        "itens": [
+            "Twisted Pair"
+        ]
+    },
+    {
+        "personagem": "Tainted Keeper",
+        "boss": "The Beast",
+        "itens": [
+            "Strawman"
+        ]
+    },
+    {
+        "personagem": "Tainted Apollyon",
+        "boss": "The Beast",
+        "itens": [
+            "Echo Chamber"
+        ]
+    },
+    {
+        "personagem": "Tainted Forgotten",
+        "boss": "The Beast",
+        "itens": [
+            "Isaac's Tomb"
+        ]
+    },
+    {
+        "personagem": "Tainted Bethany",
+        "boss": "The Beast",
+        "itens": [
+            "Vengeful Spirit"
+        ]
+    },
+    {
+        "personagem": "Tainted Jacob",
+        "boss": "The Beast",
+        "itens": [
+            "Esau Jr."
+        ]
+    }
+]
